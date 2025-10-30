@@ -1,0 +1,14 @@
+UNIFIED LEAF DISEASE ANALYSIS RESULTS
+============================================================
+Image: leaf.jpeg
+Total leaf area: 49333 pixels
+Healthy tissue: 72.81% (35919 pixels)
+Total diseased: 5.65% (2789 pixels)
+  - Yellow spots: 0.64% (314 pixels)
+  - Brown spots: 0.85% (417 pixels)
+  - Black spots: 4.17% (2058 pixels)
+============================================================
+Color Enhancement Applied:
+  - Yellow areas enhanced: 8676120 pixels
+  - Brown areas converted to black: 5726 pixels
+============================================================
